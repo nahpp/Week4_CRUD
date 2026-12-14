@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Week4_CRUD-master\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Week4_CRUD-master\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\LoginForm.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Week4_CRUD-master\\LoginForm.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\SecurityHelper.cs||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Week4_CRUD-master\\SecurityHelper.cs||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\source\\repos\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\DatabaseConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Week4_CRUD-master\\DatabaseConnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\BookRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Week4_CRUD-master\\BookRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Week4_CRUD-master\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\source\\repos\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\nick portugal\\source\\repos\\SQLQuery1.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|ResultFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\Program.cs",
+              "RelativeDocumentMoniker": "Week4_CRUD-master\\Program.cs",
+              "ToolTip": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\Program.cs",
+              "RelativeToolTip": "Week4_CRUD-master\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:24:28.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\LoginForm.cs",
+              "RelativeDocumentMoniker": "Week4_CRUD-master\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\LoginForm.cs",
+              "RelativeToolTip": "Week4_CRUD-master\\LoginForm.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAqwHgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:23:25.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SecurityHelper.cs",
+              "DocumentMoniker": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\SecurityHelper.cs",
+              "RelativeDocumentMoniker": "Week4_CRUD-master\\SecurityHelper.cs",
+              "ToolTip": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\SecurityHelper.cs",
+              "RelativeToolTip": "Week4_CRUD-master\\SecurityHelper.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAqwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:21:21.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "Week4_CRUD-master\\DatabaseConnection.cs",
+              "ToolTip": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\DatabaseConnection.cs",
+              "RelativeToolTip": "Week4_CRUD-master\\DatabaseConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:15:47.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\Form1.cs",
+              "RelativeDocumentMoniker": "Week4_CRUD-master\\Form1.cs",
+              "ToolTip": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\Form1.cs",
+              "RelativeToolTip": "Week4_CRUD-master\\Form1.cs",
+              "ViewState": "AgIAAMYBAAAAAAAAAAAqwNUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T09:51:23.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\BookRepository.cs",
+              "RelativeDocumentMoniker": "Week4_CRUD-master\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\BookRepository.cs",
+              "RelativeToolTip": "Week4_CRUD-master\\BookRepository.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAAAHcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T10:16:13.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SQLQuery1.sql ",
+              "DocumentMoniker": "C:\\Users\\nick portugal\\source\\repos\\SQLQuery1.sql",
+              "RelativeDocumentMoniker": "..\\..\\source\\repos\\SQLQuery1.sql",
+              "ToolTip": "SQLQuery1.sql ",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2026-12-14T10:14:18.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Week4_CRUD-master\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\nick portugal\\Downloads\\Week4_CRUD-master\\Week4_CRUD-master\\Form1.Designer.cs",
+              "RelativeToolTip": "Week4_CRUD-master\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T09:51:25.618Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
