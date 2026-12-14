@@ -62,3 +62,8 @@ National Teachers College
 BS Information Technology
 ITELEC2 - C# Language
 Week 5: Milestone 1 - Midterm Preparation and Defense
+
+## Release Notes — Version 1.0.1
+- **Usability Enhancement (UAT-01):** Automatically resets input fields via `ClearFields()` after adding or updating a book record.
+- **Regression & UAT Verified:** Confirmed PBKDF2 authentication, SQL Server LocalDB CRUD operations, quoted CSV export, and `%AppData%` logging.
+```[cite: 2, 3]
